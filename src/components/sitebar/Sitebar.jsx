@@ -14,13 +14,12 @@ export const Sidebar = () => {
 
       <ul className="flex-1 space-y-2">
         {menuItems.map((item, index) => (
-          <li
-            key={index}
+          <Link to={item.keys} key={index}
             className="flex items-center gap-3 p-3 rounded hover:bg-blue-700 cursor-pointer transition"
           >
             {item.icon}
-            <Link to={item.keys}>{item.name}</Link>
-          </li>
+            {item.name}
+          </Link>
         ))}
       </ul>
 
